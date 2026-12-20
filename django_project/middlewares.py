@@ -9,7 +9,8 @@ class JwtMiddleware:
     white_list = (reverse("accounts:login"),
                 #reverse("accounts:ejemplo"),
                 reverse("accounts:signup"),
-                reverse("accounts:refresh"))
+                reverse("accounts:refresh"),
+                '/admin/')
 
     def __init__(self, get_response):
         self.get_response = get_response
