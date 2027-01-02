@@ -1,5 +1,5 @@
 from rest_framework.serializers import ModelSerializer, ValidationError
-from .models import Maestro, Alumno
+from .models import Maestro, Alumno, Clase
 from datetime import date
 
 class MaestroSerializer(ModelSerializer):
@@ -17,3 +17,9 @@ class AlumnoSerializer(ModelSerializer):
         model = Alumno
         fields = "__all__"
         read_only_fields = ["matricula"]
+
+
+class ClaseSerializer(ModelSerializer):
+    class Meta:
+        model = Clase
+        fields = "__all__"
