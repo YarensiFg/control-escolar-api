@@ -2,8 +2,8 @@ from rest_framework.decorators import api_view
 from rest_framework.response import Response
 from rest_framework.viewsets import ModelViewSet, ViewSet
 from rest_framework.response import Response
-from .serializers import MaestroSerializer, AlumnoSerializer
-from .models import Maestro, Alumno
+from .serializers import MaestroSerializer, AlumnoSerializer, ClaseSerializer
+from .models import Maestro, Alumno, Clase
 
 
 # Create your views here.
@@ -21,3 +21,8 @@ class MaestroViewSet(ModelViewSet):
 class AlumnoViewSet(ModelViewSet):
     queryset = Alumno.objects.all()
     serializer_class = AlumnoSerializer
+
+
+class ClaseViewSet(ModelViewSet):
+    queryset = Clase.objects.all()
+    serializer_class = ClaseSerializer
